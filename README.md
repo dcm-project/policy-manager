@@ -1,4 +1,15 @@
-# DCM Policy Manager
+# DCM Policy Manager (archived)
+
+> [!WARNING]
+> **This repository is archived and read-only.** Do not open PRs here.
+>
+> All active development moved to the
+> [control-plane](https://github.com/dcm-project/control-plane) monolith.
+
+---
+
+<details>
+<summary><strong>Legacy README</strong> (historical reference only)</summary>
 
 A REST API service for managing and evaluating [OPA (Open Policy Agent)](https://www.openpolicyagent.org/) policies within the DCM ecosystem. The service provides full CRUD operations for policy resources and an internal engine API for evaluating service instance requests against those policies.
 
@@ -816,3 +827,5 @@ in shared-workflows for the full release process, tag behavior, and version conv
 ## License
 
 Apache License 2.0. See [LICENSE](LICENSE) for details.
+
+</details>
